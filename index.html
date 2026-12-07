@@ -97,7 +97,7 @@ p.exl {
 </table>
 
 <h3 id="Introduction">Introduction</h3>
-<p>
+<p id="Introduction_1">
 <pre>
   Human exploration of the Moon has required significant advancements in rocket technology over the decades, with NASA's Apollo programme signifying one of the greatest achievements in mankind. During the 1960s, 
   it was the Saturn V rocket used to take astronauts into space, leading to the first crewed lunar landing in 1969. Over 5 decades later, NASA introduced the Space Launch System as part of its new Artemis programme, 
@@ -108,7 +108,7 @@ p.exl {
   </p>
 
 <h3 id="Fuel">Fuel</h3>
-<p>
+<p id="Fuel_1">
 <pre>
   Another key difference between the Apollo and Artemis rockets were what fuelled their engines. NASA used RP-1, a highly refined form of kerosene to fuel their rockets in the 1960s. This was heavy and produced low 
   exhaust velocity, making it less fuel efficient. [1] In 1973, they halted their use of RP-1 in favour of liquid hydrogen and liquid oxygen. Kerosene does offer a substantial advantage in fuel density (meaning less 
@@ -132,7 +132,7 @@ p.exl {
   </p>
 
 <h3 id="Engine Design">Engine Design</h3>
-<p>
+<p id="engineDesign_1">
 <pre>
   Like the fuel that powered them, the engines used by NASA too were changed between the Apollo and Artemis rockets. Both programs utilised different combinations of propulsion systems across their rocket stages. The 
   Apollo program used the F-1, J-2 and RL10 [4], whilst Artemis used the RS-25, RL10 and solid rocket boosters [5]. The F-1 was developed to produce enormous thrust, and NASA used 5 of them to power Saturn V’s first 
@@ -149,7 +149,7 @@ p.exl {
   </p>
 
   <h3 id="Rocket Staging and Configuration">Rocket Staging and Configuration</h3>
-<p>
+<p id="Rocket_1">
 <pre>
   We've looked at what fueled the rockets and what engines they used. The next natural question is: how were these components arranged to get rockets into space? The Saturn V used 3 successive stages. Each had different 
   engines and responsibilities that helped it accelerate towards the Moon. The first stage, the S-IC, powered by F-1 engines, provided the initial thrust required to lift the rocket from Earth. It was then separated 
@@ -252,4 +252,39 @@ button.addEventListener("click", changeColor);
 </script>
 
 
+ <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Placeholder for total word count -->
+<p id="totalWordCount"></p>
+<hr>
+<script>
+  // Function to calculate and display word count for a specified section
+  function displayWordCount(sectionId, outputId) {
+    // Get the text content from the specified section
+    const text = document.getElementById(sectionId).textContent;
+    // Split text into words based on spaces and filter out any empty strings
+    const wordArray = text.trim().split(/\s+/);
+    // Count the words
+    const wordCount = wordArray.length;
+    // Return the word count for summing purposes
+    return wordCount;
+  }
+  // Function to calculate and display total word count from selected sections
+  function displayTotalWordCount() {
+    // Calculate word count for each section and accumulate the total
+    const IntroductionCount = displayWordCount("Introduction_1");
+    const FuelCount = displayWordCount("Fuel_1");
+    const EngineDesignCount = displayWordCount("engineDesign_1");
+    const RocketCount = displayWordCount("Rocket_1");
+    const ConclutionCount = displayWordCount("Conclution_1");
+
+    // Calculate the sum of all selected sections
+    const totalWordCount = IntroductionCount + FuelCount + EngineDesignCount + RocketCount;
+    // Display the total word count
+    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+  }
+  // Run the function for specific sections and display total count when the page loads
+  window.onload = displayTotalWordCount;
+</script>
 </html>
