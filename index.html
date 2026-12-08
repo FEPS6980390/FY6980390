@@ -151,7 +151,7 @@ p.exl {
   <h3 id="Rocket Staging and Configuration">Rocket Staging and Configuration</h3>
 <p id="Rocket_1">
 <pre>
-  We've looked at what fueled the rockets and what engines they used. The next natural question is: how were these components arranged to get rockets into space? The Saturn V used 3 successive stages. Each had different 
+  We've looked at what fuelled the rockets and what engines they used. The next natural question is: how were these components arranged to get rockets into space? The Saturn V used 3 successive stages. Each had different 
   engines and responsibilities that helped it accelerate towards the Moon. The first stage, the S-IC, powered by F-1 engines, provided the initial thrust required to lift the rocket from Earth. It was then separated 
   from the vehicle, allowing the second stage, the S-II, powered by J-2 engines to continue accelerating it. Finally, the third stage, the S-IVB, used a single J-2 engine to help place the rocket into orbit before 
   reigniting to propel it towards the Moon. The rockets onboard Instrument Unit coordinated most of these processes, such as the engine shutdown, stage separation, and reignition [4].  
@@ -159,6 +159,16 @@ p.exl {
   core stage. These separate once their fuel is exhausted, while the core stage then continues powering the before it too separates itself, leaving the Upper Stage to propel the spacecraft [5]. For the first three Artemis
   missions, this Upper Stage is the Interim Cryogenic Propulsion System, powered by a single RL10 engine [6]. This differs from the Saturn V's three-stage design, demonstrating an alternate approach to achieving the 
   thrust needed for lunar missions.  
+</pre>
+
+  </p>
+
+  <h3 id="Conclusion">Conclusion</h3>
+<p id="conclusion_1">
+<pre>
+  Overall, the comparison between the Saturn V and Space Launch System highlights how NASA's rocket technology has evolved over more than five decades. While Apollo prioritised achieving the first crewed Moon landing 
+  within a strict deadline, Artemis benefits from decades of accumulated engineering knowledge and technological improvements. Although the rockets differ in their fuels, engines and configurations, both demonstrate the 
+  importance of adapting engineering designs to meet increasingly ambitious exploration goals. 
 </pre>
 
   </p>
@@ -277,10 +287,10 @@ button.addEventListener("click", changeColor);
     const FuelCount = displayWordCount("Fuel_1");
     const EngineDesignCount = displayWordCount("engineDesign_1");
     const RocketCount = displayWordCount("Rocket_1");
-    const ConclutionCount = displayWordCount("Conclution_1");
+    const ConclusionCount = displayWordCount("Conclusion_1");
 
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + FuelCount + EngineDesignCount + RocketCount;
+    const totalWordCount = IntroductionCount + FuelCount + EngineDesignCount + RocketCount + ConclusionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
