@@ -55,15 +55,17 @@ p.exl {
   color: gray;
   font-style: italic;
   text-align: left;
-  margin-top: 4px;
-  margin-bottom: 0;
+  margin: 2px 0 0 0;
+  padding: 0;
 }
 
 figure {
-  margin-top: 10px;
-  margin-bottom: 10px;
-  margin-left: 0;
+  margin: 5px 0 10px 0;
   padding: 0;
+}
+
+figure img {
+  display: block;
 }
 </style>
   
@@ -115,29 +117,31 @@ figure {
   </p>
 
 <h3 id="Fuel">Fuel</h3>
-<p>
+
 <pre id="fuel_1">
   A key difference between the Apollo and Artemis rockets were what fuelled their engines. NASA used RP-1, a highly refined form of kerosene, to fuel the first stage of Saturn V in the 
   1960s. This was heavy and produced low exhaust velocity, making it less fuel efficient. [1] In 1973, they halted their use of RP-1 in favour of liquid hydrogen and liquid oxygen. Kerosene 
   does offer a substantial advantage in fuel density (meaning less tank volume is required to store it). 
   As seen in the chart below, it has approximately 11.3 times the density of liquid hydrogen.
-  <figure>
-    <img src ="hydrocarbonliquiddensity.png" alt="Banner" width="472" height="285">
+</pre>
 
-    <figcaption class="caption">
-      Figure 1
-    </figcaption>
-  </figure>
+<figure>
+  <img src="hydrocarbonliquiddensity.png" alt="Banner" width="472" height="285">
+  <figcaption class="caption">Figure 1</figcaption>
+</figure>
+
+<pre>
   However, hydrogen achieves approximately 28.5% higher specific impulse, as seen in the chart below. This measures how effectively an engine uses propellant to generate thrust.
-  <figure>
-    <img src ="Hydrocarbonspecificimpulses.png" alt="Banner" width="471" height="285">
+</pre>
 
-    <figcaption class="caption">
-      Figure 2
-    </figcaption>
-  </figure>
+<figure>
+  <img src="Hydrocarbonspecificimpulses.png" alt="Banner" width="471" height="285">
+  <figcaption class="caption">Figure 2</figcaption>
+</figure>
+
+<pre>
   Rocket engine performance relies on both combustion pressure and the molecular weight of the exhaust gases. This can be seen in the equation: 
-  <img src ="specificimpulseequation.png" alt="Banner" width="300" height="133">
+  <img src="specificimpulseequation.png" alt="Banner" width="300" height="133">
   Hydrogen produces exhaust made mostly of light water vapour, whereas kerosene produces much heavier products including carbon monoxide and carbon dioxide.  Essentially, the lighter 
   exhaust molecules of hydrogen can be accelerated to faster velocities, producing more thrust per unit mass. [2] 
 
@@ -146,7 +150,7 @@ figure {
   propellant efficiency can outweigh the disadvantage of lower density, providing better overall performance for the intended mission.
 </pre>
 
-  </p>
+
 
 <h3 id="Engine Design">Engine Design</h3>
 <p>
