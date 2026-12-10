@@ -130,7 +130,7 @@ figure img {
   <figcaption class="caption">Figure 1</figcaption>
 </figure>
 
-<pre>
+<pre id="fuel_2">
   However, hydrogen achieves approximately 28.5% higher specific impulse, as seen in the chart below. This measures how effectively an engine uses propellant to generate thrust.
 </pre>
 
@@ -139,7 +139,7 @@ figure img {
   <figcaption class="caption">Figure 2</figcaption>
 </figure>
 
-<pre>
+<pre id="fuel_3">
   Rocket engine performance relies on both combustion pressure and the molecular weight of the exhaust gases. This can be seen in the equation: 
   <img src="specificimpulseequation.png" alt="Banner" width="300" height="133">
   Hydrogen produces exhaust made mostly of light water vapour, whereas kerosene produces much heavier products including carbon monoxide and carbon dioxide.  Essentially, the lighter 
@@ -320,7 +320,7 @@ window.addEventListener('load', () => {
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("introduction_1");
-    const FuelCount = displayWordCount("fuel_1");
+    const FuelCount = displayWordCount("fuel_1") + displayWordCount("fuel_2") + displayWordCount("fuel_3");
     const EngineDesignCount = displayWordCount("engineDesign_1");
     const RocketCount = displayWordCount("rocket_1");
     const ConclusionCount = displayWordCount("conclusion_1");
